@@ -1,0 +1,37 @@
+/*
+ * Keycloak 26 bundles Font Awesome 5 Free (solid) via PatternFly but not the
+ * Brands font, so social-provider logos (fab) have no glyphs. Vendor the FA5
+ * Brands webfont here and map the brand icons this theme references.
+ */
+@font-face {
+    font-family: "Font Awesome 5 Brands";
+    font-style: normal;
+    font-weight: 400;
+    font-display: block;
+    src: url("../webfonts/fa-brands-400.woff2") format("woff2");
+}
+
+.fab {
+    font-family: "Font Awesome 5 Brands";
+    font-weight: 400;
+    -webkit-font-smoothing: antialiased;
+    display: inline-block;
+    font-style: normal;
+    font-variant: normal;
+    text-rendering: auto;
+    line-height: 1;
+}
+
+.fa-facebook::before { content: "\f09a"; }
+.fa-google::before { content: "\f1a0"; }
+.fa-github::before { content: "\f09b"; }
+.fa-linkedin::before { content: "\f08c"; }
+.fa-instagram::before { content: "\f16d"; }
+.fa-windows::before { content: "\f17a"; }
+.fa-bitbucket::before { content: "\f171"; }
+.fa-gitlab::before { content: "\f296"; }
+.fa-paypal::before { content: "\f1ed"; }
+.fa-stack-overflow::before { content: "\f16c"; }
+.fa-twitter::before { content: "\f099"; }
+.fa-usb::before { content: "\f287"; }
+.fa-bluetooth-b::before { content: "\f294"; }

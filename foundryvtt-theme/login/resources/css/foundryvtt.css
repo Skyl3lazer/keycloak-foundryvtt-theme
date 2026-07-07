@@ -27,6 +27,11 @@ input {
     background-color: rgba(255, 255, 240, 0.8);
 }
 
+input[type="checkbox"], input[type="radio"] {
+    background-color: initial;
+    width: auto;
+}
+
 input[type="text"], input[type="number"], input[type="password"], input[type="date"], input[type="time"] {
     width: calc(100% - 2px);
     min-width: 20px;
