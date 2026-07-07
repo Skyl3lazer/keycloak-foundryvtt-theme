@@ -18,7 +18,7 @@
     margin-bottom: 1rem;
 }
 
-.login-fvtt-page-header span {
+.login-fvtt-page-header span, #kc-header-wrapper {
     font-size: 1.5rem;
     display: block;
 }
@@ -78,6 +78,15 @@ hr {
     padding: 2px 12px;
     border-left: 4px solid #ff6400;
     background-image: linear-gradient(to right, rgba(255, 100, 0, .05), rgba(255, 100, 0, 0));
+}
+
+.alert-error,
+.alert-warning,
+.alert-success {
+    margin: 16px 0;
+    padding: 2px 12px;
+    border-left: 4px solid #782e22;
+    background-image: linear-gradient(to right, rgba(120, 46, 34, .15), rgba(120, 46, 34, 0));
 }
 
 /*
